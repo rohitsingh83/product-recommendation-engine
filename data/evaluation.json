@@ -1,0 +1,373 @@
+{
+ "window": {
+  "from": "2011-11-10",
+  "to": "2011-12-09"
+ },
+ "k": 10,
+ "items": 4191,
+ "shoppers": 1330,
+ "methods": [
+  {
+   "name": "popular",
+   "label": "Most popular",
+   "ours": false,
+   "recall": 0.0351,
+   "ndcg": 0.0552,
+   "map": 0.0247,
+   "precision": 0.044,
+   "hit": 0.3,
+   "coverage": 0.1464,
+   "variety": 4.5263
+  },
+  {
+   "name": "trending",
+   "label": "Trending now",
+   "ours": false,
+   "recall": 0.0558,
+   "ndcg": 0.0945,
+   "map": 0.043,
+   "precision": 0.0738,
+   "hit": 0.4489,
+   "coverage": 0.0159,
+   "variety": 7.2308
+  },
+  {
+   "name": "similar",
+   "label": "Similar titles",
+   "ours": false,
+   "recall": 0.0368,
+   "ndcg": 0.0488,
+   "map": 0.0226,
+   "precision": 0.0362,
+   "hit": 0.2429,
+   "coverage": 0.6593,
+   "variety": 4.2038
+  },
+  {
+   "name": "taste",
+   "label": "Matrix factorisation",
+   "ours": false,
+   "recall": 0.0506,
+   "ndcg": 0.078,
+   "map": 0.0361,
+   "precision": 0.0647,
+   "hit": 0.3932,
+   "coverage": 0.3573,
+   "variety": 6.3256
+  },
+  {
+   "name": "walk",
+   "label": "Graph walk",
+   "ours": false,
+   "recall": 0.0366,
+   "ndcg": 0.0477,
+   "map": 0.0235,
+   "precision": 0.0337,
+   "hit": 0.2263,
+   "coverage": 0.7245,
+   "variety": 4.8496
+  },
+  {
+   "name": "together",
+   "label": "Bought together",
+   "ours": false,
+   "recall": 0.049,
+   "ndcg": 0.0735,
+   "map": 0.0348,
+   "precision": 0.0598,
+   "hit": 0.3519,
+   "coverage": 0.379,
+   "variety": 5.4226
+  },
+  {
+   "name": "pasand",
+   "label": "Pasand",
+   "ours": true,
+   "recall": 0.1013,
+   "ndcg": 0.1505,
+   "map": 0.0805,
+   "precision": 0.1141,
+   "hit": 0.5647,
+   "coverage": 0.2996,
+   "variety": 6.1729
+  },
+  {
+   "name": "shelf",
+   "label": "Pasand with variety",
+   "ours": true,
+   "recall": 0.0997,
+   "ndcg": 0.1487,
+   "map": 0.078,
+   "precision": 0.1131,
+   "hit": 0.5684,
+   "coverage": 0.3007,
+   "variety": 6.7045
+  }
+ ],
+ "lead": {
+  "over": "Trending now",
+  "ndcg": 0.056,
+  "low": 0.0456,
+  "high": 0.0665
+ },
+ "candidate_recall": 0.4595,
+ "basket": {
+  "shoppers": 2019,
+  "methods": [
+   {
+    "name": "popular",
+    "label": "Most popular",
+    "ours": false,
+    "recall": 0.0585,
+    "ndcg": 0.0671,
+    "map": 0.0321,
+    "precision": 0.0492,
+    "hit": 0.3234,
+    "coverage": 0.2668,
+    "variety": 3.3848
+   },
+   {
+    "name": "trending",
+    "label": "Trending now",
+    "ours": false,
+    "recall": 0.0584,
+    "ndcg": 0.0749,
+    "map": 0.0357,
+    "precision": 0.0514,
+    "hit": 0.3546,
+    "coverage": 0.0166,
+    "variety": 7.2368
+   },
+   {
+    "name": "similar",
+    "label": "Similar titles",
+    "ours": false,
+    "recall": 0.1017,
+    "ndcg": 0.1274,
+    "map": 0.0696,
+    "precision": 0.085,
+    "hit": 0.474,
+    "coverage": 0.8077,
+    "variety": 4.3853
+   },
+   {
+    "name": "taste",
+    "label": "Matrix factorisation",
+    "ours": false,
+    "recall": 0.0668,
+    "ndcg": 0.0843,
+    "map": 0.0426,
+    "precision": 0.0627,
+    "hit": 0.3655,
+    "coverage": 0.37,
+    "variety": 6.4418
+   },
+   {
+    "name": "walk",
+    "label": "Graph walk",
+    "ours": false,
+    "recall": 0.1354,
+    "ndcg": 0.1765,
+    "map": 0.1048,
+    "precision": 0.1124,
+    "hit": 0.5453,
+    "coverage": 0.8733,
+    "variety": 5.7949
+   },
+   {
+    "name": "together",
+    "label": "Bought together",
+    "ours": false,
+    "recall": 0.144,
+    "ndcg": 0.194,
+    "map": 0.1151,
+    "precision": 0.1254,
+    "hit": 0.5869,
+    "coverage": 0.641,
+    "variety": 5.2576
+   },
+   {
+    "name": "pasand",
+    "label": "Pasand",
+    "ours": true,
+    "recall": 0.1792,
+    "ndcg": 0.2245,
+    "map": 0.1352,
+    "precision": 0.1438,
+    "hit": 0.6563,
+    "coverage": 0.5668,
+    "variety": 5.6815
+   },
+   {
+    "name": "shelf",
+    "label": "Pasand with variety",
+    "ours": true,
+    "recall": 0.1767,
+    "ndcg": 0.2222,
+    "map": 0.1326,
+    "precision": 0.1429,
+    "hit": 0.6503,
+    "coverage": 0.5696,
+    "variety": 6.1813
+   }
+  ],
+  "lead": {
+   "over": "Bought together",
+   "ndcg": 0.0305,
+   "low": 0.0235,
+   "high": 0.0376
+  },
+  "candidate_recall": 0.57
+ },
+ "cold": {
+  "shoppers": 2058,
+  "methods": [
+   {
+    "name": "popular",
+    "label": "Most popular",
+    "ours": false,
+    "recall": 0.0498,
+    "ndcg": 0.0604,
+    "map": 0.0281,
+    "precision": 0.0455,
+    "hit": 0.2891,
+    "coverage": 0.2371,
+    "variety": 1.1788
+   },
+   {
+    "name": "trending",
+    "label": "Trending now",
+    "ours": false,
+    "recall": 0.0453,
+    "ndcg": 0.0673,
+    "map": 0.031,
+    "precision": 0.0473,
+    "hit": 0.3411,
+    "coverage": 0.0038,
+    "variety": 7.0194
+   },
+   {
+    "name": "similar",
+    "label": "Similar titles",
+    "ours": false,
+    "recall": 0.0539,
+    "ndcg": 0.0721,
+    "map": 0.037,
+    "precision": 0.0474,
+    "hit": 0.3134,
+    "coverage": 0.8409,
+    "variety": 3.569
+   },
+   {
+    "name": "taste",
+    "label": "Matrix factorisation",
+    "ours": false,
+    "recall": 0.0712,
+    "ndcg": 0.0905,
+    "map": 0.0469,
+    "precision": 0.0643,
+    "hit": 0.3688,
+    "coverage": 0.4657,
+    "variety": 4.4568
+   },
+   {
+    "name": "walk",
+    "label": "Graph walk",
+    "ours": false,
+    "recall": 0.0754,
+    "ndcg": 0.1016,
+    "map": 0.0553,
+    "precision": 0.0659,
+    "hit": 0.3868,
+    "coverage": 0.8015,
+    "variety": 5.0671
+   },
+   {
+    "name": "together",
+    "label": "Bought together",
+    "ours": false,
+    "recall": 0.0782,
+    "ndcg": 0.107,
+    "map": 0.0588,
+    "precision": 0.07,
+    "hit": 0.397,
+    "coverage": 0.7256,
+    "variety": 4.829
+   },
+   {
+    "name": "pasand",
+    "label": "Pasand",
+    "ours": true,
+    "recall": 0.0952,
+    "ndcg": 0.1246,
+    "map": 0.0673,
+    "precision": 0.0834,
+    "hit": 0.4733,
+    "coverage": 0.6179,
+    "variety": 4.6958
+   },
+   {
+    "name": "shelf",
+    "label": "Pasand with variety",
+    "ours": true,
+    "recall": 0.0922,
+    "ndcg": 0.123,
+    "map": 0.0661,
+    "precision": 0.0818,
+    "hit": 0.4718,
+    "coverage": 0.6051,
+    "variety": 5.5131
+   }
+  ],
+  "lead": {
+   "over": "Bought together",
+   "ndcg": 0.0176,
+   "low": 0.013,
+   "high": 0.0224
+  },
+  "candidate_recall": 0.3948
+ },
+ "ann": [
+  {
+   "ef": 10,
+   "recall": 0.9649,
+   "us": 63.3,
+   "compared": 225
+  },
+  {
+   "ef": 16,
+   "recall": 0.9741,
+   "us": 80.9,
+   "compared": 303
+  },
+  {
+   "ef": 24,
+   "recall": 0.9791,
+   "us": 104.1,
+   "compared": 403
+  },
+  {
+   "ef": 40,
+   "recall": 0.9835,
+   "us": 152.9,
+   "compared": 600
+  },
+  {
+   "ef": 64,
+   "recall": 0.9866,
+   "us": 226.0,
+   "compared": 879
+  },
+  {
+   "ef": 120,
+   "recall": 0.9893,
+   "us": 390.4,
+   "compared": 1453
+  }
+ ],
+ "exact_us": 34.2,
+ "latency": {
+  "p50": 5.0,
+  "p95": 5.6
+ }
+}
