@@ -1,5 +1,7 @@
 # Pasand पसंद: a shop that learns what you like
 
+**[Try it live](https://pasand-recommendations.vercel.app)** (the first visit after a quiet spell takes a few seconds to start)
+
 Open a product and the whole shop wall changes to match. Pasand is a recommendation engine on 36,303 real orders from an online gift shop, with every algorithm written from scratch in Python. *Pasand* means liking, or choice.
 
 ![The shop wall for one shopper, with a reason under each product](docs/screenshots/shopper.jpg)
